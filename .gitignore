@@ -1,0 +1,15 @@
+# Build artifacts
+build/
+rct
+*.o
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Save files
+saves/
+*.rct
